@@ -12,4 +12,6 @@ This page contains a list of all open source builders for Imhotep.
 | ---- | ----------- | ---- | ----------- |
 | Jira Builder | [imhotep-builder-jira](https://github.com/indeedeng/imhotep-builder-jira) | [README](https://github.com/indeedeng/imhotep-builder-jira/blob/master/README.md) | Creates/updates an Imhotep dataset based on from actions taken in an instance of JIRA. Each document in an index is a single action (create, update, or comment) taken on an issue. |
 
+---
+
 ##### Permalink: https://go.indeed.com/imhotep-builders
